@@ -1,0 +1,16 @@
+{
+  "name": "travel-agent",
+  "version": "1.0.0",
+  "description": "Multi-agent travel assistant with LangChain supervisor",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start:orchestrated": "node index.js --orchestrated"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.0",
+    "@langchain/openai": "^0.3.0",
+    "dotenv": "^16.4.5"
+  }
+}
